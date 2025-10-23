@@ -1,0 +1,19 @@
+{
+    "name": "cristofercamargo/plantandoamor",
+    "description": "Projeto de aula de programa p internet",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Cristofer Nicolau Camargo",
+            "email": "cristofer.camargo@fatec.sp.gov.br"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
